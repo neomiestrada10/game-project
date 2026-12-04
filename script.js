@@ -15,4 +15,8 @@ function checkGuess() {
     const userGuess = Number(guessInput.value);
     numOfattempts++;
     attemptsDisplay.textContent = numOfattempts;
+
+    if (userGuess === secretNum) {
+        
+    }
 }

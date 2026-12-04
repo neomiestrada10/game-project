@@ -5,6 +5,7 @@
 }
 
 body {
+    font-family: cursive;
     background-image: url("images/galaxy.jpeg");
     background-size: cover;
     background-position: center;
@@ -20,6 +21,7 @@ body {
 
 .container {
     background-color: rgba(255, 255, 255, 0.5);
+    border: 2px solid #3E2F84;
     border-radius: 20px;
     padding: 40px;
     text-align: center;

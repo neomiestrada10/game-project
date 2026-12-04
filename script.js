@@ -37,3 +37,5 @@ function restartGame() {
     message.textContent = "What do you think the number is?";
     guessInput.value = "";
 }
+
+restartButton.addEventListener("click", restartGame);

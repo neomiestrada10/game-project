@@ -32,4 +32,8 @@ guessButton.addEventListener("click", checkGuess);
 function restartGame() {
     secretNum = Math.floor(Math.random() * 20) + 1;
     numOfattempts = 0;
+
+    attemptsDisplay.textContent = numOfattempts;
+    message.textContent = "What do you think the number is?";
+    guessInput.value = "";
 }

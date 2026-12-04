@@ -31,4 +31,5 @@ guessButton.addEventListener("click", checkGuess);
 /* Create restart function */
 function restartGame() {
     secretNum = Math.floor(Math.random() * 20) + 1;
+    numOfattempts = 0;
 }

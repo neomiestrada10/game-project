@@ -17,6 +17,10 @@ function checkGuess() {
     attemptsDisplay.textContent = numOfattempts;
 
     if (userGuess === secretNum) {
-        
+        message.textContent = "That was the number in my head. Good job!";
+    } else if (userGuess > secretNum) {
+        message.textContent = "Too high! Try again.";
+    } else {
+        message.textContent = "Too low! Try again.";
     }
 }

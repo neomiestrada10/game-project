@@ -13,4 +13,6 @@ let numOfattempts = 0;
 /* Create guessing function */
 function checkGuess() {
     const userGuess = Number(guessInput.value);
+    numOfattempts++;
+    attemptsDisplay.textContent = numOfattempts;
 }

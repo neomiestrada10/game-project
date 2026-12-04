@@ -24,3 +24,6 @@ function checkGuess() {
         message.textContent = "Too low! Try again.";
     }
 }
+
+/* Event listener for button */
+guessButton.addEventListener("click", checkGuess);
